@@ -1,20 +1,20 @@
 {
-  "name": "cirq_web",
-  "package": "cirq-web",
-  "version": "1.0.0",
-  "title": "مكتبة cirq_web — مكتبة cirq_web للغة APL للغة APL",
-  "description": "مكتبة cirq_web للغة APL. كلمات عربية للغة APL تلف حزمة cirq_web.",
-  "entry": "cirq_web_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cirq-web"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cirq_web"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cirq_web"
+ "name": "cirq_web",
+ "package": "cirq-web",
+ "version": "1.0.0",
+ "title": "مكتبة cirq_web للغة APL",
+ "description": "مكتبة cirq_web للغة APL. كلمات عربية للغة APL تلف حزمة cirq_web.",
+ "entry": "cirq_web_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cirq-web"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cirq_web"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cirq_web"
 }
